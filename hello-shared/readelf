@@ -1,5 +1,4 @@
-aarch64-linux-readelf -a hello
-
+$ aarch64-linux-readelf -a hello
 ELF Header:
   Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
   Class:                             ELF64
@@ -306,8 +305,7 @@ Displaying notes found in: .note.ABI-tag
   GNU                  0x00000010	NT_GNU_ABI_TAG (ABI version tag)
     OS: Linux, ABI: 3.7.0
 
-aarch64-linux-readelf -a libmessage.so
-
+$ aarch64-linux-readelf -a libmessage.so
 ELF Header:
   Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
   Class:                             ELF64
